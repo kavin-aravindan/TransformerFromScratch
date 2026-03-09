@@ -1,0 +1,4 @@
+epoch,lr-AdamW,step,train/loss_aux,train/loss_main,train/loss_step,val/loss,val/loss_aux,val/loss_main
+,2.9999999999999997e-06,9,,,,,,
+0,,9,9.091275215148926,502.51959228515625,502.6105041503906,,,
+0,,12,,,,496.3594055175781,9.412432670593262,496.2653503417969
